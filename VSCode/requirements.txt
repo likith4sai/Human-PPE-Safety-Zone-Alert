@@ -1,0 +1,6 @@
+ultralytics==8.4.225
+opencv-python
+numpy
+pandas
+PyYAML
+Pillow

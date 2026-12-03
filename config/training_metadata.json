@@ -1,0 +1,31 @@
+{
+  "dataset_url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/construction-ppe.zip",
+  "dataset_yaml": "/kaggle/working/construction_ppe_download/construction-ppe/data.yaml",
+  "base_model": "yolo26n.pt",
+  "epochs_requested": 80,
+  "image_size": 960,
+  "batch_size": 8,
+  "device": "Tesla T4",
+  "best_checkpoint": "/kaggle/working/final_models/construction_ppe_yolo26n_best.pt",
+  "classes": {
+    "0": "helmet",
+    "1": "gloves",
+    "2": "vest",
+    "3": "boots",
+    "4": "goggles",
+    "5": "Person",
+    "6": "no_helmet",
+    "7": "no_goggle",
+    "8": "no_gloves",
+    "9": "no_boots",
+    "10": "forklift",
+    "11": "no_vest"
+  },
+  "public_validation": {
+    "metrics/precision(B)": 0.8512672868167783,
+    "metrics/recall(B)": 0.7692334613841542,
+    "metrics/mAP50(B)": 0.812993665283098,
+    "metrics/mAP50-95(B)": 0.5985896433703164,
+    "fitness": 0.5985896433703164
+  }
+}

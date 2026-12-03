@@ -1,0 +1,46 @@
+[
+  {
+    "model": "Original 12-class PPE detector",
+    "experiment_type": "historical_baseline",
+    "precision": 0.874,
+    "recall": 0.767,
+    "mAP50": 0.813,
+    "mAP50_95": 0.594,
+    "accuracy": null,
+    "specificity": null,
+    "notes": "Notebook historical result; no_helmet mAP50 = 0.727"
+  },
+  {
+    "model": "3-class site specialist detector",
+    "experiment_type": "historical_experiment",
+    "precision": 0.929,
+    "recall": 0.825,
+    "mAP50": 0.877,
+    "mAP50_95": 0.679,
+    "accuracy": null,
+    "specificity": null,
+    "notes": "No consistent site-level advantage; not selected"
+  },
+  {
+    "model": "Helmet verifier V1",
+    "experiment_type": "historical_experiment",
+    "precision": 0.9498,
+    "recall": 0.9014,
+    "mAP50": null,
+    "mAP50_95": null,
+    "accuracy": 0.9091,
+    "specificity": 0.9218,
+    "notes": "Public crop validation threshold 0.50; rejected after d4 cloth-covering regression review"
+  },
+  {
+    "model": "Helmet verifier V2",
+    "experiment_type": "historical_experiment",
+    "precision": null,
+    "recall": null,
+    "mAP50": null,
+    "mAP50_95": null,
+    "accuracy": 0.9197,
+    "specificity": null,
+    "notes": "Approximate public validation accuracy recorded in notebook; research evidence only"
+  }
+]

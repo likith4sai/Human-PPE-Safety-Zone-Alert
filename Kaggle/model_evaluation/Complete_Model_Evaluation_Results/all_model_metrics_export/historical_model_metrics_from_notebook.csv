@@ -1,0 +1,5 @@
+model,experiment_type,precision,recall,mAP50,mAP50_95,accuracy,specificity,notes
+Original 12-class PPE detector,historical_baseline,0.874,0.767,0.813,0.594,,,Notebook historical result; no_helmet mAP50 = 0.727
+3-class site specialist detector,historical_experiment,0.929,0.825,0.877,0.679,,,No consistent site-level advantage; not selected
+Helmet verifier V1,historical_experiment,0.9498,0.9014,,,0.9091,0.9218,Public crop validation threshold 0.50; rejected after d4 cloth-covering regression review
+Helmet verifier V2,historical_experiment,,,,,0.9197,,Approximate public validation accuracy recorded in notebook; research evidence only

@@ -1,0 +1,12 @@
+evaluation_item,available,explanation,status
+Model checkpoint inventory,True,Eight checkpoint files discovered; some are duplicate copies.,AVAILABLE
+YOLO training epoch curves,True,Training and validation history available for the discovered run.,AVAILABLE
+"Detector precision, recall and mAP",True,Recorded public validation metrics are available.,AVAILABLE
+Helmet verifier V1 metrics,True,Historical public crop validation metrics are documented.,AVAILABLE
+Helmet verifier V2 metrics,True,Historical public crop validation accuracy is documented; detailed metrics are incomplete.,AVAILABLE
+Class-wise detector metrics,False,Requires per-class precision/recall/AP evidence.,NOT AVAILABLE
+Confusion matrix and PR curves,True,Only files actually found are displayed.,AVAILABLE
+Independent site-video ground truth,False,No completed independent labels for d1–d4; site-video accuracy cannot be claimed.,NOT AVAILABLE
+Site-video person detection precision/recall,False,Requires independent person annotations.,NOT AVAILABLE
+Site-video helmet accuracy,False,Requires independent helmet labels.,NOT AVAILABLE
+Site-video ROI accuracy,False,Requires independent ROI labels.,NOT AVAILABLE
